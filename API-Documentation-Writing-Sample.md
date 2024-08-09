@@ -17,7 +17,7 @@ Register for an account on Stripe.com to be able to get full access.
 Stripe API supports the following types of authentication:
 - bearer token
 Give an example how it may look like:
-"Authorization: Bearer sk_test_51OkXbfFJqhUGOiERR9p9Qn79rwfw0evU3rvTSCpejQTD6hcxsCq3c1QPaHtziZIxAXj0fUd0keH4MPEjgUy8llw100DcjOb6Ib"
+"Authorization: Bearer sk_test_51OkXbfFJqhUGOiERR9p9Qn79rwfw0evU3rvTSCpejQTD6hcxsCq3c1QPaHtziZIxAXj0fUd0keH4MPEjthisisanexample"
 
 ## Requests and Responses of the Stripe API
 
